@@ -6,7 +6,11 @@
 
 لایسنس MIT · پایتون + FastAPI + SQLite · بدون مرحله‌ی build
 
+**دموی آنلاین:** https://ejentbazaar.binux.tech · **پنل ادمین:** `/admin` (توکن دمو: `demo-admin`)
+
 </div>
+
+![نمای صفحه‌ی اصلی](docs/shots/ejent-hero-desktop.png)
 
 ---
 
