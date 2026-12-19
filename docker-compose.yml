@@ -1,0 +1,16 @@
+services:
+  ejentbazaar:
+    build: .
+    ports:
+      - "8300:8300"
+    environment:
+      EJENT_DB: /app/data/ejentbazaar.db
+      EJENT_DATA_DIR: /app/data
+      EJENT_ADMIN_TOKEN: ${EJENT_ADMIN_TOKEN:-demo-admin}
+      EJENT_TELEGRAM: ${EJENT_TELEGRAM:-https://t.me/ejentbazaar}
+    volumes:
+      - ejent_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  ejent_data:

@@ -1,0 +1,12 @@
+{
+  "slug": "sqlite",
+  "name": "SQLite MCP",
+  "description": "اجرای کوئری و بررسی اسکیمای پایگاه‌داده‌ی SQLite به‌صورت خواندنی.",
+  "repo_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sqlite",
+  "homepage_url": "https://modelcontextprotocol.io",
+  "author": "modelcontextprotocol",
+  "tags": ["database", "local", "official"],
+  "tools": ["read_query", "list_tables", "describe_table"],
+  "install_cmd": "uvx mcp-server-sqlite --db-path ./data.db",
+  "auth": "none"
+}

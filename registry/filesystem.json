@@ -1,0 +1,12 @@
+{
+  "slug": "filesystem",
+  "name": "Filesystem MCP",
+  "description": "دسترسی امن به فایل‌های محلی؛ خواندن، نوشتن و جست‌وجو در پوشه‌های مجاز.",
+  "repo_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+  "homepage_url": "https://modelcontextprotocol.io",
+  "author": "modelcontextprotocol",
+  "tags": ["files", "local", "official"],
+  "tools": ["read_file", "write_file", "list_directory", "search_files"],
+  "install_cmd": "npx -y @modelcontextprotocol/server-filesystem /path/to/dir",
+  "auth": "none"
+}

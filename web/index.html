@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ایجنت‌بازار — بازار ایجنت‌ها و MCP</title>
+  <meta name="description" content="بازار ایجنت‌های هوش مصنوعی: اکانت مدل‌ها و رجیستری اوپن‌سورس سرورهای MCP">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="6" r="2.6"/><circle cx="18" cy="18" r="2.6"/><path d="M8.3 10.9 15.7 7.1M8.3 13.1l7.4 3.8"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>ایجنت‌بازار</strong>
+          <small>EjentBazaar</small>
+        </span>
+      </a>
+      <nav class="nav">
+        <a href="#products">اکانت‌ها</a>
+        <a href="#mcps">دایرکتوری MCP</a>
+        <a href="#submit">ثبت MCP</a>
+        <a class="btn btn-ghost" id="tg-link-top" href="#" target="_blank" rel="noopener">کانال تلگرام</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">بازار ایجنت‌ها</p>
+          <h1>اکانت مدل‌های هوش مصنوعی،<br>کنار ابزارهای <span class="hl">MCP</span></h1>
+          <p class="lead">ایجنت‌بازار دو تا کار می‌کنه: اکانت مدل‌های هوش مصنوعی رو بهت می‌رسونه و یه دایرکتوری اوپن‌سورس از سرورهای MCP داره که هر کسی می‌تونه توش ثبتش کنه.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#products">دیدن اکانت‌ها</a>
+            <a class="btn btn-soft" href="#mcps">گشتن بین MCPها</a>
+          </div>
+          <dl class="stats" id="stats">
+            <div><dt id="stat-products">—</dt><dd>محصول فعال</dd></div>
+            <div><dt id="stat-mcps">—</dt><dd>سرور MCP تأییدشده</dd></div>
+            <div><dt>MIT</dt><dd>لایسنس رجیستری</dd></div>
+          </dl>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <div class="terminal-line"><span class="dot"></span> Registry API</div>
+          <pre>GET /api/mcps?q=fetch
+POST /mcp  → tools/call
+  <span class="tk-key">"name"</span>: <span class="tk-str">"search_mcps"</span>
+  <span class="tk-key">"query"</span>: <span class="tk-str">"database"</span>
+→ <span class="tk-ok">4 servers</span></pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>اکانت‌های هوش مصنوعی</h2>
+            <p>سفارش رو ثبت کن؛ پشتیبانی توی تلگرام برای پرداخت و تحویل هماهنگ می‌کنه.</p>
+          </div>
+          <span class="pill-note">داده‌ی نمایشی</span>
+        </div>
+        <div class="grid products-grid" id="products-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="mcps" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>دایرکتوری MCP</h2>
+            <p>هر MCP تأییدشده اینجام لیست می‌شه و از طریق API و خود پروتکل MCP هم قابل جست‌وجوئه.</p>
+          </div>
+          <a class="btn btn-primary btn-sm" href="#submit">ثبت MCP جدید</a>
+        </div>
+        <div class="toolbar">
+          <input id="mcp-search" type="search" placeholder="جست‌وجو بین MCPها… (مثلاً github، database)" aria-label="جست‌وجوی MCP">
+          <div class="chips" id="tag-chips"></div>
+        </div>
+        <div class="grid mcps-grid" id="mcps-grid" aria-live="polite"></div>
+        <p class="empty" id="mcps-empty" hidden>چیزی پیدا نشد.</p>
+      </div>
+    </section>
+
+    <section id="submit" class="section">
+      <div class="container submit-grid">
+        <div>
+          <h2>MCP خودت رو ثبت کن</h2>
+          <p>هر کسی می‌تونه سرور MCP خودش رو معرفی کنه. درخواستت می‌ره توی صف بررسی؛ بعد از تأیید ادمین، توی دایرکتوری و API عمومی میاد.</p>
+          <ul class="check-list">
+            <li>ریپوی عمومی و لایسنس اوپن‌سورس</li>
+            <li>توضیح روشن و ابزارها (tools) مشخص</li>
+            <li>راه نصب و نوع احراز هویت</li>
+          </ul>
+          <p class="hint">یا مستقیم از گیت‌هاب: فایل مانیفست رو به پوشه‌ی <code>registry/</code> اضافه کن و PR بفرست.</p>
+        </div>
+        <form class="card form-card" id="submit-form">
+          <div class="field-row">
+            <label>نام MCP
+              <input name="name" required minlength="2" maxlength="80" placeholder="مثلاً Weather MCP">
+            </label>
+            <label>نامک (slug)
+              <input name="slug" required pattern="[a-z0-9][a-z0-9\-]{1,48}" placeholder="weather-mcp" dir="ltr" title="حروف کوچک انگلیسی، عدد و خط تیره">
+            </label>
+          </div>
+          <label>توضیح
+            <textarea name="description" required minlength="10" maxlength="1000" rows="3" placeholder="این سرور چه کاری انجام می‌دهد؟"></textarea>
+          </label>
+          <label>آدرس ریپو
+            <input name="repo_url" required type="url" dir="ltr" placeholder="https://github.com/you/your-mcp">
+          </label>
+          <div class="field-row">
+            <label>نویسنده
+              <input name="author" maxlength="80" placeholder="نام یا آیدی">
+            </label>
+            <label>نوع احراز هویت
+              <select name="auth">
+                <option value="none">بدون احراز هویت</option>
+                <option value="token">توکن / API key</option>
+                <option value="oauth">OAuth</option>
+              </select>
+            </label>
+          </div>
+          <div class="field-row">
+            <label>برچسب‌ها (با کاما جدا کن)
+              <input name="tags" placeholder="weather, api, tools">
+            </label>
+            <label>ابزارها (با کاما جدا کن)
+              <input name="tools" placeholder="get_weather, forecast">
+            </label>
+          </div>
+          <label>دستور نصب
+            <input name="install_cmd" dir="ltr" placeholder="npx -y your-mcp-package">
+          </label>
+          <div class="form-foot">
+            <button class="btn btn-primary" type="submit">ارسال برای بررسی</button>
+            <p class="form-msg" id="submit-msg" role="status"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>
+        <strong>ایجنت‌بازار</strong>
+        <p>پروژه‌ی دمو و اوپن‌سورس — لایسنس MIT</p>
+      </div>
+      <div class="footer-links">
+        <a id="tg-link" href="#" target="_blank" rel="noopener">تلگرام</a>
+        <a href="https://github.com/Amirali2agh/ejentbazaar" target="_blank" rel="noopener">گیت‌هاب</a>
+        <a href="/docs">API</a>
+        <a href="/admin">ادمین</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="order-modal">
+    <form method="dialog" class="modal-card" id="order-form">
+      <button class="modal-close" value="cancel" aria-label="بستن">×</button>
+      <h3 id="order-title">ثبت سفارش</h3>
+      <input type="hidden" name="product_slug" id="order-slug">
+      <label>راه ارتباطی (آیدی یا شماره تلگرام)
+        <input name="contact" required minlength="5" maxlength="200" placeholder="@username">
+      </label>
+      <label>توضیح (اختیاری)
+        <textarea name="note" maxlength="500" rows="2" placeholder="مثلاً تعرفه‌ی ماهانه"></textarea>
+      </label>
+      <div class="form-foot">
+        <button class="btn btn-primary" type="submit" value="send">ثبت درخواست</button>
+        <p class="form-msg" id="order-msg" role="status"></p>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

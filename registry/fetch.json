@@ -1,0 +1,12 @@
+{
+  "slug": "fetch",
+  "name": "Fetch MCP",
+  "description": "دریافت محتوای صفحات وب و تبدیل آن به متن قابل استفاده برای مدل.",
+  "repo_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch",
+  "homepage_url": "https://modelcontextprotocol.io",
+  "author": "modelcontextprotocol",
+  "tags": ["web", "official"],
+  "tools": ["fetch"],
+  "install_cmd": "uvx mcp-server-fetch",
+  "auth": "none"
+}

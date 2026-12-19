@@ -1,0 +1,12 @@
+{
+  "slug": "time",
+  "name": "Time MCP",
+  "description": "گرفتن زمان و تبدیل منطقه‌ی زمانی برای مدل‌ها.",
+  "repo_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/time",
+  "homepage_url": "https://modelcontextprotocol.io",
+  "author": "modelcontextprotocol",
+  "tags": ["utility", "official"],
+  "tools": ["get_current_time", "convert_time"],
+  "install_cmd": "uvx mcp-server-time",
+  "auth": "none"
+}
