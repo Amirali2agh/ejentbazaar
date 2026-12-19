@@ -1,0 +1,12 @@
+{
+  "slug": "github",
+  "name": "GitHub MCP",
+  "description": "مدیریت ریپوها، ایشوها و پول‌ریکوئست‌ها از داخل کلاینت هوش مصنوعی.",
+  "repo_url": "https://github.com/github/github-mcp-server",
+  "homepage_url": "https://github.com/github/github-mcp-server",
+  "author": "github",
+  "tags": ["developer", "git", "official"],
+  "tools": ["search_repositories", "get_issue", "create_pull_request"],
+  "install_cmd": "docker run -i --rm -e GITHUB_PERSONAL_ACCESS_TOKEN ghcr.io/github/github-mcp-server",
+  "auth": "token"
+}

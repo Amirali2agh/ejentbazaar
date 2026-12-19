@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>پنل ادمین — ایجنت‌بازار</title>
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body class="admin-body">
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="6" r="2.6"/><circle cx="18" cy="18" r="2.6"/><path d="M8.3 10.9 15.7 7.1M8.3 13.1l7.4 3.8"/></svg>
+        </span>
+        <span class="brand-text"><strong>ایجنت‌بازار</strong><small>پنل مدیریت</small></span>
+      </a>
+      <a class="btn btn-ghost" href="/">بازگشت به سایت</a>
+    </div>
+  </header>
+
+  <main class="container admin-main">
+    <section class="card login-card" id="login-card">
+      <h1>ورود ادمین</h1>
+      <p>توکن ادمین رو وارد کن (توی اجرای دمو: <code>demo-admin</code>).</p>
+      <form id="login-form" class="inline-form">
+        <input type="password" id="admin-token" dir="ltr" placeholder="admin token" autocomplete="current-password">
+        <button class="btn btn-primary" type="submit">ورود</button>
+      </form>
+    </section>
+
+    <div id="dash" hidden>
+      <div class="admin-top">
+        <h1>داشبورد</h1>
+        <button class="btn btn-soft btn-sm" id="refresh-btn">به‌روزرسانی</button>
+      </div>
+      <div class="admin-stats" id="admin-stats"></div>
+
+      <section class="card">
+        <h2>درخواست‌های MCP</h2>
+        <div class="tabs" id="mcp-tabs">
+          <button class="tab is-active" data-status="pending">در انتظار</button>
+          <button class="tab" data-status="approved">تأییدشده</button>
+          <button class="tab" data-status="rejected">ردشده</button>
+        </div>
+        <div id="mcps-list" class="admin-list"></div>
+      </section>
+
+      <section class="card">
+        <h2>سفارش‌ها</h2>
+        <div id="orders-list" class="admin-list"></div>
+      </section>
+
+      <section class="card">
+        <h2>محصولات</h2>
+        <div id="products-list" class="admin-list"></div>
+        <details class="add-product">
+          <summary>افزودن محصول</summary>
+          <form id="product-form" class="form-grid">
+            <input name="slug" placeholder="slug (chatgpt-plus)" dir="ltr" required>
+            <input name="title" placeholder="عنوان" required>
+            <input name="model" placeholder="نام مدل" required>
+            <input name="price_toman" type="number" min="0" placeholder="قیمت (تومان)" required>
+            <input name="stock" type="number" min="0" placeholder="موجودی" required>
+            <input name="badge" placeholder="برچسب (اختیاری)">
+            <input name="description" class="span-2" placeholder="توضیح">
+            <button class="btn btn-primary" type="submit">ذخیره</button>
+          </form>
+        </details>
+      </section>
+    </div>
+  </main>
+
+  <script src="/static/admin.js"></script>
+</body>
+</html>

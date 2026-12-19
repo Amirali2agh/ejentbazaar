@@ -1,0 +1,12 @@
+{
+  "slug": "memory",
+  "name": "Memory MCP",
+  "description": "حافظه‌ی دانش‌پایه‌ای پایدار برای نگه‌داشتن ترجیحات و یادداشت‌ها بین گفتگوها.",
+  "repo_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
+  "homepage_url": "https://modelcontextprotocol.io",
+  "author": "modelcontextprotocol",
+  "tags": ["memory", "local", "official"],
+  "tools": ["create_entities", "search_nodes", "read_graph"],
+  "install_cmd": "npx -y @modelcontextprotocol/server-memory",
+  "auth": "none"
+}
