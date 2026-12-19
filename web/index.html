@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ایجنت‌بازار — بازار ایجنت‌ها و MCP</title>
   <meta name="description" content="بازار ایجنت‌های هوش مصنوعی: اکانت مدل‌ها و رجیستری اوپن‌سورس سرورهای MCP">
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
   <link rel="stylesheet" href="/static/app.css">
 </head>
 <body>
@@ -37,7 +38,7 @@
           <p class="lead">ایجنت‌بازار دو تا کار می‌کنه: اکانت مدل‌های هوش مصنوعی رو بهت می‌رسونه و یه دایرکتوری اوپن‌سورس از سرورهای MCP داره که هر کسی می‌تونه توش ثبتش کنه.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#products">دیدن اکانت‌ها</a>
-            <a class="btn btn-soft" href="#mcps">گشتن بین MCPها</a>
+            <a class="btn btn-soft" href="#mcps">گشتن بین MCP‌ها</a>
           </div>
           <dl class="stats" id="stats">
             <div><dt id="stat-products">—</dt><dd>محصول فعال</dd></div>
@@ -79,7 +80,7 @@ POST /mcp  → tools/call
           <a class="btn btn-primary btn-sm" href="#submit">ثبت MCP جدید</a>
         </div>
         <div class="toolbar">
-          <input id="mcp-search" type="search" placeholder="جست‌وجو بین MCPها… (مثلاً github، database)" aria-label="جست‌وجوی MCP">
+          <input id="mcp-search" type="search" placeholder="جست‌وجو بین MCP‌ها… (مثلاً github، database)" aria-label="جست‌وجوی MCP">
           <div class="chips" id="tag-chips"></div>
         </div>
         <div class="grid mcps-grid" id="mcps-grid" aria-live="polite"></div>
