@@ -163,7 +163,7 @@ POST /mcp  → tools/call
 
   <dialog class="modal" id="order-modal">
     <form method="dialog" class="modal-card" id="order-form">
-      <button class="modal-close" value="cancel" aria-label="بستن">×</button>
+      <button class="modal-close" type="button" aria-label="بستن" onclick="this.closest('dialog').close()">×</button>
       <h3 id="order-title">ثبت سفارش</h3>
       <input type="hidden" name="product_slug" id="order-slug">
       <label>راه ارتباطی (آیدی یا شماره تلگرام)

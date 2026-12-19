@@ -75,6 +75,7 @@
       });
       msg.textContent = out.message || "سفارش ثبت شد.";
       e.target.reset();
+      setTimeout(() => modal.close(), 1400);
     } catch (err) {
       msg.classList.add("err");
       msg.textContent = err.message;
